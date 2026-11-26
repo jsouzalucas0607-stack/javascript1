@@ -1,0 +1,54 @@
+
+
+let a = "10";  
+let b = 5;  
+console.log(a + b);  
+console.log(Number(a) + b);  
+console.log(typeof a);  
+
+const nota = 7;  
+nota = 8;  
+let Nome = "Ana";  
+console.log(nome);  
+
+let resposta;  
+console.log(resposta);  
+console.log(typeof resposta);  
+resposta = "sim";  
+con  
+
+let nome = "Ana";
+let idade = 16;
+let cidade = "Sapucaia do Sul";
+let curso = "Desenvolvimento de Sistemas";
+
+console.log(`Eu sou ${nome}, tenho ${idade} anos, moro em ${cidade} e estudo ${curso}.`);
+
+let = 1;
+let = 2;
+
+let temp = a;   // guarda o valor de a
+a = b;          // a recebe o valor de b
+b = temp;       // b recebe o valor que estava em a
+
+console.log(a); // 2
+console.log(b); // 1
+
+let celsius = Number(prompt("Digite a temperatura em °C:"));
+let fahrenheit = celsius * 1.8 + 32;
+
+console.log(`${celsius}°C = ${fahrenheit}°F`);
+
+let nota1 = Number(prompt("Digite a primeira nota:"));
+let nota2 = Number(prompt("Digite a segunda nota:"));
+let nota3 = Number(prompt("Digite a terceira nota:"));
+
+let media = (nota1 + nota2 + nota3) / 3;   // parênteses são importantes!
+
+console.log(`A média é: ${media}`); 
+let valorTotal = Number(prompt("Digite o valor total da conta:"));
+let amigos = Number(prompt("Quantos amigos vão rachar?"));
+
+let valorPorPessoa = valorTotal / amigos;
+
+console.log(`Cada um paga: R$ ${valorPorPessoa.toFixed(2)}`);
